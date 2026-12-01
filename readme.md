@@ -4577,6 +4577,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
     - [PIT Audit Registry](https://github.com/MaxWellApexLab/pit-audit-registry) - reproducible screens of public finance datasets for incomplete-cross-section leakage; every entry ships the command that regenerates its numbers
     - [closure_drift](https://github.com/luizfnsilva/closure_drift) - Checks that each version label in a git repo maps to exactly one code state across its tags, so a cited version (archived on Zenodo with a DOI) is unambiguous
     - [SciProof](https://github.com/hayagrivai-labs/sciproof) - Records computational experiments and creates machine-verifiable evidence manifests: integrity hashes, opt-in re-execution, numerical tolerances, and direct LaTeX macro exports for paper drafts
+    - [hermeval](https://github.com/bharatsikka/hermeval) - hermetic LLM evaluation: pins and checks everything a benchmark score depends on (dataset and weight hashes, prompts, inference engine build and settings, hardware, Nix environment), asks every question twice to confirm the answers repeat, and compares runs answer by answer ([docs](https://bharatsikka.github.io/hermeval/), [DOI](https://doi.org/10.5281/zenodo.24649029))
 - Linux-related (polyglot)
     - [Reproducible Builds](https://reproducible-builds.org/) - a set of software development practices that create an independently-verifiable path from source to binary code
     - [BILN](https://github.com/JimmyXtesla/BILN) - a lightweight, "black box" flight recorder for bioinformatics experiments
