@@ -4585,7 +4585,6 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
     - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - flight recorder for AI coding-agent runs: captures the model traffic, shell commands and per-turn file changes from outside the agent process, then re-executes the same run offline with the network off
     - [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - archive of AI agents’ pre-run instructions and tool schemas; entries include regeneration commands and labels distinguishing wire-captured from model-reported data for reproducibility
     - [K-Veritas](https://kveritas.org) - wraps any experiment command and seals its results with the code, hardware and time that produced them in a signed report anyone can verify, without re-running the code ([docs](https://kveritas.org/docs/index.html), [releases](https://github.com/27-GROUP/kveritas-releases), [source](https://github.com/27-GROUP/kveritas-go))
-    - [DataCheck Source Data Case Studies & BigInt GRIM](https://github.com/datacheck-cc/source-data-case-studies) - Curated dataset of 20 retracted *Nature* Portfolio source-data workbooks paired with a dependency-free MIT pure-BigInt GRIM reference (`grim.mjs`, 244 `Decimal` parity test vectors) for pre-submission checks of reported sample means, cross-sheet data reuse, and scaling/offset anomalies, improving tabular auditability before publication (DOI: 10.5281/zenodo.24524868; [GRIM calculator](https://datacheck.cc/en/tools/grim-test), [local precheck](https://datacheck.cc/en/tools/source-data-precheck))
 
 ## Literature tools
 - [citeguard](https://github.com/wedo911/citeguard) - checks whether a cited paper has been retracted, corrected, or flagged with an expression of concern, reading both publisher-asserted Crossref metadata and the Retraction Watch records Crossref backfills (which catch retractions publishers never recorded); ships as a Python library/CLI, an MCP server, and a GitHub Action so a bibliography can be checked in CI, no API key
@@ -4618,6 +4617,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 - [Evidaxis Momentum Snapshots](https://evidaxis.org) - Weekly measurement series built to stay checkable: each record has a versioned methodology and snapshot id, inputs are hash-pinned with provenance, corrections append rather than edit, and the archive folds into a weekly Merkle root anyone can recompute from a published script.
 - [Extremal Values Registry](https://github.com/extremal-values-registry/extremal-values-registry) - Sourced, dated best-known values for 322 extremal problems, plus an audit finding 69 of 268 AI-math benchmark targets stale or malformed. Benchmarks can cite an entry id instead of a hard-coded number.
 - [AI Science Tracker](https://aisciencetracker.org/) - catalog of AI-enabled scientific discoveries, each linked to its source with an evidence level
+- [DataCheck](https://datacheck.cc/en) - source-data duplicate checker with 20 retracted-paper case studies
 
 ## Data Repositories
 All these repositories assign Digital Object Identifiers (DOIs) to data
