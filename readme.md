@@ -4578,6 +4578,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
     - [closure_drift](https://github.com/luizfnsilva/closure_drift) - Checks that each version label in a git repo maps to exactly one code state across its tags, so a cited version (archived on Zenodo with a DOI) is unambiguous
     - [SciProof](https://github.com/hayagrivai-labs/sciproof) - Records computational experiments and creates machine-verifiable evidence manifests: integrity hashes, opt-in re-execution, numerical tolerances, and direct LaTeX macro exports for paper drafts
     - [hermeval](https://github.com/bharatsikka/hermeval) - hermetic LLM evaluation: pins datasets, weights, prompts, engine and environment, and compares runs answer by answer
+    - [ztxexp](https://github.com/ztxtech/ztxexp) - Python experiment orchestration for reproducible parameter sweeps: records each configuration's parameters, status and metrics in a local directory, skips already-succeeded configurations when a sweep is extended, and compares results in pandas
 - Linux-related (polyglot)
     - [Reproducible Builds](https://reproducible-builds.org/) - a set of software development practices that create an independently-verifiable path from source to binary code
     - [BILN](https://github.com/JimmyXtesla/BILN) - a lightweight, "black box" flight recorder for bioinformatics experiments
