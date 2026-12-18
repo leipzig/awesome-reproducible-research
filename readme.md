@@ -4634,6 +4634,7 @@ Places to find papers with code or portals to host them
 - [NARPS](https://github.com/poldrack/narps) - Code related to Neuroimaging Analysis Replication and Prediction Study
 - [Codeocean](https://codeocean.com/explore) - A gallery of cloud-based containers with reproducible analyses
 - [Scigantic](https://scigantic.com/) - Catalog of 8,000+ public scientific datasets, 300+ of them with a starter notebook that is published with the outputs it printed when it ran against the dataset's files, read in place from the public source. Anyone can read the outputs without an account, and the same notebook reopens in a hosted Jupyter session on the same read-only mount to be rerun and compared. Freemium
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open CC-BY-4.0 clinical calculation and health reference repository (with archived Zenodo dataset DOI `10.5281/zenodo.25181432`) publishing inspectable reference equations (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c-to-eAG), 37 stateless calculator APIs, and 5 `SKILL.md` skills for reproducible non-diagnostic health computations.
 
 ## Runnable Papers
 Experimental papers that have associated notebooks
