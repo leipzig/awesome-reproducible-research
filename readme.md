@@ -4634,6 +4634,7 @@ Places to find papers with code or portals to host them
 - [NARPS](https://github.com/poldrack/narps) - Code related to Neuroimaging Analysis Replication and Prediction Study
 - [Codeocean](https://codeocean.com/explore) - A gallery of cloud-based containers with reproducible analyses
 - [Scigantic](https://scigantic.com/) - Catalog of 8,000+ public scientific datasets, 300+ of them with a starter notebook that is published with the outputs it printed when it ran against the dataset's files, read in place from the public source. Anyone can read the outputs without an account, and the same notebook reopens in a hosted Jupyter session on the same read-only mount to be rerun and compared. Freemium
+- [Vitiligo Initiative](https://github.com/recepsirin/vitiligo-initiative) - Open-source vitiligo evidence engine and interactive [discovery portal](https://huggingface.co/spaces/re-cep/vitiligo-curative-discovery) with 32 SHA-256 pre-registered clinical forecasting and omics/bio-FM audits (publishing negative results verbatim) and a checksummed Apache-2.0 [Zenodo archive](https://doi.org/10.5281/zenodo.25452855).
 
 ## Runnable Papers
 Experimental papers that have associated notebooks
