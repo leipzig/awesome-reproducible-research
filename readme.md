@@ -4578,6 +4578,8 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
     - [closure_drift](https://github.com/luizfnsilva/closure_drift) - Checks that each version label in a git repo maps to exactly one code state across its tags, so a cited version (archived on Zenodo with a DOI) is unambiguous
     - [SciProof](https://github.com/hayagrivai-labs/sciproof) - Records computational experiments and creates machine-verifiable evidence manifests: integrity hashes, opt-in re-execution, numerical tolerances, and direct LaTeX macro exports for paper drafts
     - [hermeval](https://github.com/bharatsikka/hermeval) - hermetic LLM evaluation: pins datasets, weights, prompts, engine and environment, and compares runs answer by answer
+    - [Horus Runtime](https://github.com/temple-compute/horus-runtime) - workflow engine that runs a pipeline from one YAML or Python file on a laptop or Slurm, tracking artifacts and skipping completed tasks
+    - [ztxexp](https://github.com/ztxtech/ztxexp) - runs parameter sweeps, records each run's config and metrics locally, and skips configurations already done
 - Linux-related (polyglot)
     - [Reproducible Builds](https://reproducible-builds.org/) - a set of software development practices that create an independently-verifiable path from source to binary code
     - [BILN](https://github.com/JimmyXtesla/BILN) - a lightweight, "black box" flight recorder for bioinformatics experiments
@@ -4602,7 +4604,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 - [DataLad](https://www.datalad.org/) - Git-based versioning for data and provenance
 - [Overture](https://www.overture.bio/) - Portal, query interface, visualization and schema framework that powers ICGC, KFDC, GDC
 - [Fairly Toolset](https://fairly.readthedocs.io) - Tools for preparing, publishing and downloading datasets from research data repositories directly into computing environments. It provides integration with [Zenodo](https://fairly.readthedocs.io) and [Figshare](https://figshare.com/).
-- [Falsify / PRML](https://github.com/studio-11-co/falsify) - Pre-Registered ML Manifest specification (CC BY 4.0). SHA-256 commits an evaluation claim — metric, comparator, threshold, dataset hash, seed — before the experiment runs; forward-only `prior_hash` chain prevents silent post-hoc edits. Four reference implementations (Python, JS, Go, Rust) reproduce 20 conformance vectors byte-for-byte. DOI: 10.5281/zenodo.20177839.
+- [Falsify / PRML](https://github.com/falsify-dev/falsify) - Pre-Registered ML Manifest spec: hashes an evaluation claim (metric, threshold, dataset, seed) before the experiment runs
 ## Books
 - [Reproducible Research with R and R Studio 2013](https://g.co/kgs/RxcFNm)
 - [Implementing Reproducible Research 2014](https://osf.io/s9tya/) - Describes projects: Sumatra, Vistrails, CDE, SOLE, JUMBO, CML, knitr. Content available on OSF.
