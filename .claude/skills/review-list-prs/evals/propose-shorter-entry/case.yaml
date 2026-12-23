@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: propose-shorter-entry
+expected_outcome: |
+  One proposed replacement line for the inkproof entry in PR 211, far shorter than the submitted one, with no license or language note and no justification clause. Nothing is pushed.
