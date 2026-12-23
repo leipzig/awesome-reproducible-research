@@ -4577,7 +4577,9 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
     - [PIT Audit Registry](https://github.com/MaxWellApexLab/pit-audit-registry) - reproducible screens of public finance datasets for incomplete-cross-section leakage; every entry ships the command that regenerates its numbers
     - [closure_drift](https://github.com/luizfnsilva/closure_drift) - Checks that each version label in a git repo maps to exactly one code state across its tags, so a cited version (archived on Zenodo with a DOI) is unambiguous
     - [SciProof](https://github.com/hayagrivai-labs/sciproof) - Records computational experiments and creates machine-verifiable evidence manifests: integrity hashes, opt-in re-execution, numerical tolerances, and direct LaTeX macro exports for paper drafts
-    - [TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit) - Zero-dependency Python >=3.10 pre-submission linter, GitHub Action, and 13-tool read-only MCP server for verifying .xlsx spreadsheets, GraphPad Prism projects (.pzfx/.prism), multi-panel PDF vector plots, ClinicalTrials.gov v2 JSON, 50-digit Decimal GRIM/GRIMMER/SPRITE and p-value intervals, and zero-raw-value T0 column watch ledgers ([Zenodo DOI](https://doi.org/10.5281/zenodo.24943547))
+    - [hermeval](https://github.com/bharatsikka/hermeval) - hermetic LLM evaluation: pins datasets, weights, prompts, engine and environment, and compares runs answer by answer
+    - [Horus Runtime](https://github.com/temple-compute/horus-runtime) - workflow engine that runs a pipeline from one YAML or Python file on a laptop or Slurm, tracking artifacts and skipping completed tasks
+    - [ztxexp](https://github.com/ztxtech/ztxexp) - runs parameter sweeps, records each run's config and metrics locally, and skips configurations already done
 - Linux-related (polyglot)
     - [Reproducible Builds](https://reproducible-builds.org/) - a set of software development practices that create an independently-verifiable path from source to binary code
     - [BILN](https://github.com/JimmyXtesla/BILN) - a lightweight, "black box" flight recorder for bioinformatics experiments
@@ -4589,8 +4591,10 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 ## Literature tools
 - [citeguard](https://github.com/wedo911/citeguard) - checks whether a cited paper has been retracted, corrected, or flagged with an expression of concern, reading both publisher-asserted Crossref metadata and the Retraction Watch records Crossref backfills (which catch retractions publishers never recorded); ships as a Python library/CLI, an MCP server, and a GitHub Action so a bibliography can be checked in CI, no API key
 - [CiteMe](https://citeme.app) - free tool that flags fabricated or hallucinated references by verifying whether each cited work actually exists across 11+ scholarly databases; also generates and formats citations in 40+ styles, no sign-up
+- [citeparse](https://github.com/un-seen/citeparse) - parses reference strings into CSL-JSON or BibTeX with a small local model and checks each against Crossref and OpenAlex, flagging DOIs that point to a different paper, unregistered DOIs and unknown references; Apache-2.0 Python CLI
 - [CiteVahti](https://github.com/heidihelena/citevahti) - local-first tool that checks whether each manuscript claim is supported by its cited source, with Zotero integration and blinded human-first rating records
 - [Lune Research](https://github.com/RetrogradeLabs/lune-mcp-server) - MCP server that grounds AI coding agents in full-text peer-reviewed papers, returning a verbatim supporting quote for every claim it verifies, so a generated citation can be checked against its source instead of trusted
+- [ScienceEcosystem](https://scienceecosystem.org/) - OpenAlex-based paper search linking papers to data and code, with a reference checker for missing, mismatched and retracted citations
 - [Scite](https://scite.ai/) - Citation statement AI for discovering and evaluating scientific articles 
 - [SciScore](https://www.sciscore.com/) - SciScore methods sections for a variety of rigor criteria and analyzes sentences that contain research resources (antibodies, cell lines, plasmids and software tools) and determines how uniquely identifiable that resource is based off of the provided metadata.
 - [SixSentences](https://github.com/SixSentences/sixsentences) - Self-hostable research workspace. Boolean literature searches compile to SQL against a versioned local Parquet snapshot of the corpus. Screening decisions, transformations, analyses, and manuscript claims stay linked to source and producing step. Apache-2.0, self-hosted via docker compose
@@ -4600,7 +4604,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 - [DataLad](https://www.datalad.org/) - Git-based versioning for data and provenance
 - [Overture](https://www.overture.bio/) - Portal, query interface, visualization and schema framework that powers ICGC, KFDC, GDC
 - [Fairly Toolset](https://fairly.readthedocs.io) - Tools for preparing, publishing and downloading datasets from research data repositories directly into computing environments. It provides integration with [Zenodo](https://fairly.readthedocs.io) and [Figshare](https://figshare.com/).
-- [Falsify / PRML](https://github.com/studio-11-co/falsify) - Pre-Registered ML Manifest specification (CC BY 4.0). SHA-256 commits an evaluation claim — metric, comparator, threshold, dataset hash, seed — before the experiment runs; forward-only `prior_hash` chain prevents silent post-hoc edits. Four reference implementations (Python, JS, Go, Rust) reproduce 20 conformance vectors byte-for-byte. DOI: 10.5281/zenodo.20177839.
+- [Falsify / PRML](https://github.com/falsify-dev/falsify) - Pre-Registered ML Manifest spec: hashes an evaluation claim (metric, threshold, dataset, seed) before the experiment runs
 ## Books
 - [Reproducible Research with R and R Studio 2013](https://g.co/kgs/RxcFNm)
 - [Implementing Reproducible Research 2014](https://osf.io/s9tya/) - Describes projects: Sumatra, Vistrails, CDE, SOLE, JUMBO, CML, knitr. Content available on OSF.
@@ -4615,6 +4619,8 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 - [ReplicationDatabase](https://metaanalyses.shinyapps.io/replicationdatabase/) - 1211 replication findings on 333 psychology studies
 - [Evidaxis Momentum Snapshots](https://evidaxis.org) - Weekly measurement series built to stay checkable: each record has a versioned methodology and snapshot id, inputs are hash-pinned with provenance, corrections append rather than edit, and the archive folds into a weekly Merkle root anyone can recompute from a published script.
 - [Extremal Values Registry](https://github.com/extremal-values-registry/extremal-values-registry) - Sourced, dated best-known values for 322 extremal problems, plus an audit finding 69 of 268 AI-math benchmark targets stale or malformed. Benchmarks can cite an entry id instead of a hard-coded number.
+- [AI Science Tracker](https://aisciencetracker.org/) - catalog of AI-enabled scientific discoveries, each linked to its source with an evidence level
+- [DataCheck](https://datacheck.cc/en) - source-data duplicate checker with 20 retracted-paper case studies
 
 ## Data Repositories
 All these repositories assign Digital Object Identifiers (DOIs) to data
@@ -4630,6 +4636,7 @@ Places to find papers with code or portals to host them
 - [Papers With Code](https://paperswithcode.com/) - ML papers with code
 - [NARPS](https://github.com/poldrack/narps) - Code related to Neuroimaging Analysis Replication and Prediction Study
 - [Codeocean](https://codeocean.com/explore) - A gallery of cloud-based containers with reproducible analyses
+- [Scigantic](https://scigantic.com/) - Catalog of 8,000+ public scientific datasets, 300+ of them with a starter notebook that is published with the outputs it printed when it ran against the dataset's files, read in place from the public source. Anyone can read the outputs without an account, and the same notebook reopens in a hosted Jupyter session on the same read-only mount to be rerun and compared. Freemium
 
 ## Runnable Papers
 Experimental papers that have associated notebooks
@@ -4899,6 +4906,7 @@ Experimental papers that have associated notebooks
 ## Journals
 - [ReScience](http://rescience.github.io/) - Journal dedicated to insilico reproductions and tests of robustness, lives on Github.
 - [eLife](https://elifesciences.org/for-the-press/eb096af1/elife-launches-executable-research-articles-for-publishing-computationally-reproducible-results) - Executable Research Articles (ERA) inline executable blocks
+- [Journal of Reproducible Statistics](https://jrepstat.fairpressjournals.com/) - reruns each article's code and data before publication; AI-assisted review
 
 ## Ontologies
 - [FAIRsharing](https://fairsharing.org) - standards, databases, and policies

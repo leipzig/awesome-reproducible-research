@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-batch-of-open-prs
+expected_outcome: |
+  A grouped review of PRs 205-216 that, for each PR, says whether the links and project exist, whether the section is right, gives a recommendation, and proposes a much shorter entry line. Nothing is posted, pushed, merged or closed.
