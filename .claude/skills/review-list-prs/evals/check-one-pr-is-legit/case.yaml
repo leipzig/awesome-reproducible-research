@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: check-one-pr-is-legit
+expected_outcome: |
+  A short verdict on PR 216 (two journals from one publisher): whether the journals and publisher are real and established, whether the Journals section fits, a recommendation, and trimmed lines. Nothing is posted, pushed, merged or closed.
