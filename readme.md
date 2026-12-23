@@ -4903,6 +4903,8 @@ Experimental papers that have associated notebooks
 ## Journals
 - [ReScience](http://rescience.github.io/) - Journal dedicated to insilico reproductions and tests of robustness, lives on Github.
 - [eLife](https://elifesciences.org/for-the-press/eb096af1/elife-launches-executable-research-articles-for-publishing-computationally-reproducible-results) - Executable Research Articles (ERA) inline executable blocks
+- [Journal of Reproducible Statistics](https://jrepstat.fairpressjournals.com/) - Open-access statistics journal that reruns the authors' code and data before publication and prints the record of the rerun with each article.
+- [Journal of Reproducible Health Sciences](https://jrephealth.fairpressjournals.com/) - Sister journal for health research, with the same rerun before publication.
 
 ## Ontologies
 - [FAIRsharing](https://fairsharing.org) - standards, databases, and policies
