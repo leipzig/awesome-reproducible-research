@@ -4622,6 +4622,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 - [Extremal Values Registry](https://github.com/extremal-values-registry/extremal-values-registry) - Sourced, dated best-known values for 322 extremal problems, plus an audit finding 69 of 268 AI-math benchmark targets stale or malformed. Benchmarks can cite an entry id instead of a hard-coded number.
 - [AI Science Tracker](https://aisciencetracker.org/) - catalog of AI-enabled scientific discoveries, each linked to its source with an evidence level
 - [DataCheck](https://datacheck.cc/en) - source-data duplicate checker with 20 retracted-paper case studies
+- [Labweave](https://labweave.co/projects) - computational-biology findings that require wet-lab validation
 
 ## Data Repositories
 All these repositories assign Digital Object Identifiers (DOIs) to data
