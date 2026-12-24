@@ -4642,6 +4642,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 - [ReplicationDatabase](https://metaanalyses.shinyapps.io/replicationdatabase/) - 1211 replication findings on 333 psychology studies
 - [Evidaxis Momentum Snapshots](https://evidaxis.org) - Weekly measurement series built to stay checkable: each record has a versioned methodology and snapshot id, inputs are hash-pinned with provenance, corrections append rather than edit, and the archive folds into a weekly Merkle root anyone can recompute from a published script.
 - [Extremal Values Registry](https://github.com/extremal-values-registry/extremal-values-registry) - Sourced, dated best-known values for 322 extremal problems, plus an audit finding 69 of 268 AI-math benchmark targets stale or malformed. Benchmarks can cite an entry id instead of a hard-coded number.
+- [The Economic Node](https://theeconomicnode.com/) - Studies whose test plans are written and dated before the test is run, with CC0 data, MIT code and notebooks that reproduce every figure.
 - [AI Science Tracker](https://aisciencetracker.org/) - catalog of AI-enabled scientific discoveries, each linked to its source with an evidence level
 - [DataCheck](https://datacheck.cc/en) - source-data duplicate checker with 20 retracted-paper case studies
 - [Labweave](https://labweave.co/projects) - computational-biology findings that require wet-lab validation
