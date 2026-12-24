@@ -4603,6 +4603,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
     - [Horus Runtime](https://github.com/temple-compute/horus-runtime) - workflow engine that runs a pipeline from one YAML or Python file on a laptop or Slurm, tracking artifacts and skipping completed tasks
     - [ztxexp](https://github.com/ztxtech/ztxexp) - runs parameter sweeps, records each run's config and metrics locally, and skips configurations already done
     - [TruthLens OpenAudit](https://github.com/Ziqi/truthlens-openaudit) - zero-dependency linter for source-data spreadsheets and reported statistics (GRIM, GRIMMER, SPRITE)
+    - [graith](https://github.com/darg-labs/graith) - packages a trained robot policy with its environment, safety rules and evaluation receipts as one SHA-256-pinned bundle; `graith eval` re-runs each receipt's episodes on its sealed seeds and diffs them against the published rows
 - Linux-related (polyglot)
     - [Reproducible Builds](https://reproducible-builds.org/) - a set of software development practices that create an independently-verifiable path from source to binary code
     - [BILN](https://github.com/JimmyXtesla/BILN) - a lightweight, "black box" flight recorder for bioinformatics experiments
