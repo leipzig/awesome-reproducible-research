@@ -2991,6 +2991,28 @@ Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recomme
 						</p>
 					</td>
 				</tr>
+				<tr>
+					<td>
+						<p>
+							<a href="https://hypepaper.app/articles/promised-paper-code"><span title="They promised to release the code. Two in three did">HypePaper <meta property="datePublished" content="2026-12-26">2026</span></a>
+						</p>
+					</td>
+					<td>
+						<p>
+							Machine learning
+						</p>
+					</td>
+					<td>
+						<p>
+							Census
+						</p>
+					</td>
+					<td>
+						<p>
+							412 papers
+						</p>
+					</td>
+				</tr>
 				<!--study_placeholder-->
 			</tbody>
 		</table>
