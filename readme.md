@@ -9,6 +9,7 @@
 - [Awesome Reproducible Research  ](#awesome-reproducible-research--)
 	- [Case studies](#case-studies)
 	- [Ad-hoc reproductions](#ad-hoc-reproductions)
+		- [AI-assisted reproductions](#ai-assisted-reproductions)
 	- [Theory papers](#theory-papers)
 	- [Theses and dissertations](#theses-and-dissertations)
 	- [Tool reviews](#tool-reviews)
@@ -2991,28 +2992,6 @@ Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recomme
 						</p>
 					</td>
 				</tr>
-				<tr>
-					<td>
-						<p>
-							<a href="https://hypepaper.app/articles/promised-paper-code"><span title="They promised to release the code. Two in three did">HypePaper <meta property="datePublished" content="2026-12-26">2026</span></a>
-						</p>
-					</td>
-					<td>
-						<p>
-							Machine learning
-						</p>
-					</td>
-					<td>
-						<p>
-							Census
-						</p>
-					</td>
-					<td>
-						<p>
-							412 papers
-						</p>
-					</td>
-				</tr>
 				<!--study_placeholder-->
 			</tbody>
 		</table>
@@ -3097,6 +3076,11 @@ https://doi.org/10.1186/s40168-018-0575-4
 				</tr>
 				</tbody>
 		</table>
+
+### AI-assisted reproductions
+Reproductions, audits and censuses carried out largely by AI tools
+- [Blacklight](https://blacklight.science/) - AI-powered scan of the source data of over a million papers; reports 500 whose measured data match random number generator output
+- [HypePaper](https://blog.hypepaper.app/articles/promised-paper-code) - census of 412 early-2026 arXiv papers whose abstracts promised code; two in three had released it by year end
 			
 
 
