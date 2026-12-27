@@ -4625,6 +4625,7 @@ analysis, and metabarcoding studies.">Advancing Genomic and Transcriptomic Knowl
 ## Scientific Data Management Systems
 - [DVC](https://dvc.org/) - DVC tracks machine learning models and data sets
 - [DataLad](https://www.datalad.org/) - Git-based versioning for data and provenance
+- [dvn](https://mgao6767.github.io/dvn/) - Links a Git commit to the exact data used in an analysis and shows which rows changed between revisions
 - [Overture](https://www.overture.bio/) - Portal, query interface, visualization and schema framework that powers ICGC, KFDC, GDC
 - [Fairly Toolset](https://fairly.readthedocs.io) - Tools for preparing, publishing and downloading datasets from research data repositories directly into computing environments. It provides integration with [Zenodo](https://fairly.readthedocs.io) and [Figshare](https://figshare.com/).
 - [Falsify / PRML](https://github.com/falsify-dev/falsify) - Pre-Registered ML Manifest spec: hashes an evaluation claim (metric, threshold, dataset, seed) before the experiment runs
