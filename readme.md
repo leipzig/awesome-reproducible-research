@@ -3081,6 +3081,7 @@ https://doi.org/10.1186/s40168-018-0575-4
 Reproductions, audits and censuses carried out largely by AI tools
 - [Blacklight](https://blacklight.science/) - AI-powered scan of the source data of over a million papers; reports 500 whose measured data match random number generator output
 - [HypePaper](https://blog.hypepaper.app/articles/promised-paper-code) - census of 412 early-2026 arXiv papers whose abstracts promised code; two in three had released it by year end
+- [Journal Forensics 2026](https://github.com/rpinho/science/tree/main/journal_forensics_2026) - census of 10,581 open-access 2024-2026 papers in five flagship journals; recomputed test statistics and a three-model review find 24 with impossible printed math, none flagged on PubPeer
 			
 
 
