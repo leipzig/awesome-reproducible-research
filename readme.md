@@ -2995,13 +2995,12 @@ Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recomme
 				<tr>
 					<td>
 						<p>
-							<a href="https://arxiv.org/abs/2609.30074">Sarkar
-							<meta property="datePublished" content="2026-09-24">2026</a>
+							<a href="https://arxiv.org/abs/2609.30074"><span title="How Reproducible Are Evaluation Conclusions? A Self-Audit of LLM-Inferred Prompt Structure">Sarkar <meta property="datePublished" content="2026-09-24">2026</span></a>
 						</p>
 					</td>
 					<td>
 						<p>
-							<span title="How Reproducible Are Evaluation Conclusions? A Self-Audit of LLM-Inferred Prompt Structure">Natural language processing</span>
+							Natural language processing
 						</p>
 					</td>
 					<td>
