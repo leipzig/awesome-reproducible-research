@@ -2992,6 +2992,28 @@ Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recomme
 						</p>
 					</td>
 				</tr>
+				<tr>
+					<td>
+						<p>
+							<a href="https://arxiv.org/abs/2609.30074"><span title="How Reproducible Are Evaluation Conclusions? A Self-Audit of LLM-Inferred Prompt Structure">Sarkar <meta property="datePublished" content="2026-09-24">2026</span></a>
+						</p>
+					</td>
+					<td>
+						<p>
+							Natural language processing
+						</p>
+					</td>
+					<td>
+						<p>
+							Robustness test
+						</p>
+					</td>
+					<td>
+						<p>
+							8 model variants
+						</p>
+					</td>
+				</tr>
 				<!--study_placeholder-->
 			</tbody>
 		</table>
